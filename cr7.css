@@ -1,0 +1,41 @@
+*{
+    padding: 0%;
+    margin: 0%;
+
+}
+.box{
+    background-color: black;
+    width: 50px;
+    padding: 100px;
+    margin: 300;
+    border: 5px;
+    color: white;
+    border: 5px solid blue;
+    overflow: auto;
+    text-align: center;
+
+}
+.box1{
+    background-color: rgb(40, 12, 167);
+    width: 50px;
+    padding: 100px;
+    margin: 300;
+    border: 5px;
+    color: white;
+    border: 5px solid rgb(255, 0, 64);
+    overflow: auto;
+    text-align: center;
+
+}
+.box2{
+    background-color: rgb(211, 31, 31);
+    width: 50px;
+    padding: 100px;
+    margin: 300;
+    border: 5px;
+    color: white;
+    border: 5px solid rgb(0, 255, 98);
+    overflow: auto;
+    text-align: center;
+
+}
